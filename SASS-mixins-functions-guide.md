@@ -16,5 +16,16 @@ Usage: `@include li-reset;`
 
 Usage: `@include ie('display','block');`
 
+## @include media()
+- (include-media)[https://include-media.com/] sass plugin to allow easy inline media queries
+- See link above for multiple examples
+
+Usage: 
+```sass
+@include media('<sm') {
+  display:none;
+}
+```
+
 ## size...
 - wtf?
