@@ -23,7 +23,7 @@ Usage: `@include ie('display','block');`
 Usage: 
 ```sass
 @include media('<sm') {
-  display:none;
+  display:none
 }
 ```
 
