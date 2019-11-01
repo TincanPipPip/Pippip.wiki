@@ -28,4 +28,8 @@ Usage:
 ```
 
 ## size...
-- wtf?
+- **Jamie**
+
+## @mixin responsive-table($headers: ())
+- Responsive table mixin
+- **Jamie**
