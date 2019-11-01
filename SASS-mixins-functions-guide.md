@@ -27,7 +27,7 @@ Usage:
 }
 ```
 
-## size...
+## @function size($size, $base-font-size: $font-base-size, $unit: 'rem')
 - **Jamie**
 
 ## @mixin responsive-table($headers: ())
