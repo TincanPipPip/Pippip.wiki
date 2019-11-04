@@ -31,5 +31,19 @@ Usage:
 - **Jamie**
 
 ## @mixin responsive-table($headers: ())
-- Responsive table mixin
-- **Jamie**
+- Creates a responsive table
+- Accepts a list of headers to replace main table headers on mobile.
+
+Usage: 
+```sass
+table {
+ @include responsive-table(
+    $headers: (
+      "Adult",
+      "Student",
+      "Jobseeker",
+      "Under 26"
+    )
+  );
+}
+```
