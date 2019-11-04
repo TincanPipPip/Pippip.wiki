@@ -28,7 +28,30 @@ Usage:
 ```
 
 ## @function size($size, $base-font-size: $font-base-size, $unit: 'rem')
-- **Jamie**
+- Easily convert fixed size units (px) to relative ones (em/rem).
+- Enables units to scale with root font size.
+
+Usage: 
+```sass
+// Convert 20px to rem relative to root font size
+.banner {
+  margin-top: size(20px);
+}
+
+// Adding 'px' suffix is optional.
+.banner {
+  margin-top: size(20);
+}
+
+// Optionally specify the relative unit to convert to
+.banner {
+  margin-top: size(20px, rem);
+}
+
+.banner {
+  margin-top: size(20px, em);
+}
+```
 
 ## @mixin responsive-table($headers: ())
 - Creates a responsive table
