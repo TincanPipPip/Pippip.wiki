@@ -43,7 +43,8 @@ Usage:
   margin-top: size(20);
 }
 
-// Optionally specify the relative unit to convert to
+// Optionally specify the relative unit to convert to.
+// Accepts either rem/em.
 .banner {
   margin-top: size(20px, rem);
 }
