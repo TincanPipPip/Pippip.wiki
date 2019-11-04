@@ -27,7 +27,7 @@ Usage:
 }
 ```
 
-## @function size($size, $base-font-size: $font-base-size, $unit: 'rem')
+## @function size($size, $unit: 'rem', $base-font-size: $font-base-size)
 - Easily convert fixed size units (px) to relative ones (em/rem).
 - Enables units to scale with root font size.
 
