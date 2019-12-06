@@ -1,1 +1,1 @@
-Welcome to the Pippip-v2 wiki!
+Welcome to the Pippip wiki!
